@@ -1,0 +1,11 @@
+=== Atención y Seguimiento de Solicitudes — Demostración Abstract Factory ===
+
+--- 1. Familia Ventanilla ---
+[VENTANILLA] Formulario impreso con sello de recepción -> ACUSE IMPRESO | Folio SOL-0001 | Firma y sello de ventanilla | Compatibles: SÍ
+
+--- 2. Familia Portal web ---
+[PORTAL_WEB] Formulario web con validación de campos en línea -> ACUSE DIGITAL | Folio SOL-0002 | Enviado al correo del solicitante | Compatibles: SÍ
+
+--- 3. Qué evita la fábrica: mezclar productos de familias distintas ---
+Mezcla manual (formulario VENTANILLA + comprobante PORTAL_WEB) compatible: NO
+Con la fábrica nunca ocurre: cada fábrica entrega productos del mismo canal.
